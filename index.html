@@ -67,6 +67,7 @@
           <a href="#about" class="nav-link whitespace-nowrap hover:text-emerald-800 transition">About</a>
           <a href="#products" class="nav-link whitespace-nowrap hover:text-emerald-800 transition">Products</a>
           <a href="#gallery" class="nav-link whitespace-nowrap hover:text-emerald-800 transition">Gallery</a>
+          <a href="#robotics" class="nav-link whitespace-nowrap hover:text-emerald-800 transition">Robotics</a>
           <a href="#experience" class="nav-link whitespace-nowrap hover:text-emerald-800 transition">Experience</a>
           <a href="#workshop" class="nav-link whitespace-nowrap hover:text-emerald-800 transition">Workshop</a>
           <a href="#contact" class="nav-link whitespace-nowrap hover:text-emerald-800 transition">Contact</a>
@@ -91,6 +92,7 @@
           <a href="#about" class="block px-3 py-2 rounded-lg hover:bg-emerald-50 hover:text-emerald-800">About</a>
           <a href="#products" class="block px-3 py-2 rounded-lg hover:bg-emerald-50 hover:text-emerald-800">Products</a>
           <a href="#gallery" class="block px-3 py-2 rounded-lg hover:bg-emerald-50 hover:text-emerald-800">Gallery</a>
+          <a href="#robotics" class="block px-3 py-2 rounded-lg hover:bg-emerald-50 hover:text-emerald-800">Robotics Engineering</a>
           <a href="#experience" class="block px-3 py-2 rounded-lg hover:bg-emerald-50 hover:text-emerald-800">Experience</a>
           <a href="#workshop" class="block px-3 py-2 rounded-lg hover:bg-emerald-50 hover:text-emerald-800">Workshop</a>
           <a href="#contact" class="block px-3 py-2 rounded-lg hover:bg-emerald-50 hover:text-emerald-800">Contact</a>
@@ -437,6 +439,171 @@
     </div>
   </section>
 
+  
+  <!-- ROBOTICS ENGINEERING SECTION (INTEGRATED) -->
+  <section id="robotics" class="py-16 sm:py-20 bg-slate-50 border-t border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-4 mb-10">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-widest text-emerald-700">Smart Agriculture &amp; Automation</span>
+          <h2 class="mt-2 text-2xl sm:text-4xl font-extrabold text-slate-900">Robotics Engineering Division</h2>
+          <p class="mt-2 text-sm text-slate-600 max-w-2xl">Remote-controlled orchard mowers, tracked crawler tillers, and rugged field control tablets. Click any card for full details.</p>
+        </div>
+        <div class="flex flex-wrap gap-2" id="robotFilters">
+          <button data-rfilter="all" class="rfilter-btn px-4 py-1.5 rounded-full text-sm font-semibold bg-emerald-900 text-white transition">All (8)</button>
+          <button data-rfilter="rovers" class="rfilter-btn px-4 py-1.5 rounded-full text-sm font-semibold bg-white border border-slate-300 text-slate-700 hover:bg-slate-100 transition">Field Robots</button>
+          <button data-rfilter="terminals" class="rfilter-btn px-4 py-1.5 rounded-full text-sm font-semibold bg-white border border-slate-300 text-slate-700 hover:bg-slate-100 transition">Control Tablets</button>
+        </div>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6" id="roboticsGrid">
+        <!-- 1. Wheeled Orchard Lawn Mower Robot -->
+        <article class="gallery-card robot-card bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition cursor-pointer flex flex-col"
+          data-rcategory="rovers"
+          data-title="4WD Remote-Controlled Orchard Mower"
+          data-badge="Field Robot"
+          data-img="images/robotics-wheeled-mower.jpg"
+          data-desc="A low-profile, 4-wheel-drive robotic lawn mower built specifically for clearing thick grass and weeds underneath low-hanging orchard canopies without risking operator fatigue. Features high-torque electric wheel hub motors paired with a heavy-duty petrol cutting engine and a front protective chain guard."
+          data-specs="Drive System: 4WD Electric Hub Motors|Cutting Unit: Heavy-Duty Engine Deck|Safety: Front Chain Debris Shield|Best For: Apple, Citrus &amp; Mango Orchards|Control: Remote / Wireless Ready">
+          <div class="aspect-square bg-slate-100 overflow-hidden">
+            <img src="images/robotics-wheeled-mower.jpg" alt="4WD Remote-Controlled Orchard Mower" class="w-full h-full object-cover" />
+          </div>
+          <div class="p-4 flex-1 flex flex-col">
+            <span class="text-[11px] font-bold uppercase tracking-wider text-emerald-700">Field Robot</span>
+            <h3 class="mt-1 font-bold text-slate-900 text-base leading-snug">4WD Orchard Mower Robot</h3>
+            <p class="mt-1 text-xs text-slate-600 line-clamp-2">Low-clearance 4WD remote mower with heavy front chain guard.</p>
+          </div>
+        </article>
+
+        <!-- 2. Wheeled + Tracked Mower Fleet -->
+        <article class="gallery-card robot-card bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition cursor-pointer flex flex-col"
+          data-rcategory="rovers"
+          data-title="Dual-Chassis Robotic Mower Lineup"
+          data-badge="Field Robot"
+          data-img="images/robotics-mower-fleet.jpg"
+          data-desc="Side-by-side comparison of wheeled all-terrain and tracked crawler robotic mowers. The wheeled model excels on flat lawns and orchard lanes with faster maneuverability, while the rubber-tracked chassis delivers superior grip and stability on steep slopes, embankments, and muddy terrain."
+          data-specs="Configurations: 4WD Wheeled &amp; Rubber Tracked|Chassis: Heavy-Gauge Powder-Coated Steel|Slope Handling: Enhanced on Tracked Model|Deck Protection: Front Chain Curtain">
+          <div class="aspect-square bg-slate-100 overflow-hidden">
+            <img src="images/robotics-mower-fleet.jpg" alt="Dual-Chassis Robotic Mower Lineup" class="w-full h-full object-cover" />
+          </div>
+          <div class="p-4 flex-1 flex flex-col">
+            <span class="text-[11px] font-bold uppercase tracking-wider text-emerald-700">Field Robot</span>
+            <h3 class="mt-1 font-bold text-slate-900 text-base leading-snug">Wheeled &amp; Tracked Mower Fleet</h3>
+            <p class="mt-1 text-xs text-slate-600 line-clamp-2">Dual robotic mowing platforms for flat turf and steep terrain.</p>
+          </div>
+        </article>
+
+        <!-- 3. Tracked Crawler Rotary Tiller Robot -->
+        <article class="gallery-card robot-card bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition cursor-pointer flex flex-col"
+          data-rcategory="rovers"
+          data-title="Tracked Crawler Multi-Attachment Tiller"
+          data-badge="Field Robot"
+          data-img="images/robotics-crawler-tiller.jpg"
+          data-desc="Compact orange rubber-tracked robotic crawler fitted with a front-mounted rotary tiller hood and interchangeable heavy steel attachments—including spiral auger blades, curved tine cultivators, and deep-digging paddle wheels. Ideal for soil loosening, trenching, weeding, and orchard inter-row cultivation."
+          data-specs="Mobility: Heavy-Duty Rubber Crawler Tracks|Front Tool: Rotary Tiller with Steel Guard|Included Tools: Spiral Augers, Tines &amp; Paddle Wheels|Application: Soil Prep, Ditching &amp; Weeding">
+          <div class="aspect-square bg-slate-100 overflow-hidden">
+            <img src="images/robotics-crawler-tiller.jpg" alt="Tracked Crawler Multi-Attachment Tiller" class="w-full h-full object-cover" />
+          </div>
+          <div class="p-4 flex-1 flex flex-col">
+            <span class="text-[11px] font-bold uppercase tracking-wider text-emerald-700">Field Robot</span>
+            <h3 class="mt-1 font-bold text-slate-900 text-base leading-snug">Crawler Rotary Tiller Robot</h3>
+            <p class="mt-1 text-xs text-slate-600 line-clamp-2">Tracked mini-tiller with auger, tine, and paddle wheel attachments.</p>
+          </div>
+        </article>
+
+        <!-- 4. Field Operator with Rugged Tablet -->
+        <article class="gallery-card robot-card bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition cursor-pointer flex flex-col"
+          data-rcategory="terminals"
+          data-title="Outdoor Heavy-Machinery Control Tablet"
+          data-badge="Control Terminal"
+          data-img="images/robotics-field-operator.jpg"
+          data-desc="Real-world outdoor deployment of a sunlight-readable rugged touchscreen tablet next to yellow hydraulic machinery. Built to be operated with work gloves in dusty, bright field environments for real-time telemetry monitoring, GPS route mapping, and equipment diagnostics."
+          data-specs="Environment: Dust, Shock &amp; Glare Resistant|Input: Glove-Friendly Capacitive Touch|Mount/Use: Handheld or Cab/Arm Mount|Use Case: Live Telemetry &amp; Field Diagnostics">
+          <div class="aspect-square bg-slate-900 overflow-hidden">
+            <img src="images/robotics-field-operator.jpg" alt="Outdoor Heavy-Machinery Control Tablet" class="w-full h-full object-cover" />
+          </div>
+          <div class="p-4 flex-1 flex flex-col">
+            <span class="text-[11px] font-bold uppercase tracking-wider text-sky-700">Control Terminal</span>
+            <h3 class="mt-1 font-bold text-slate-900 text-base leading-snug">Field Operator Control Terminal</h3>
+            <p class="mt-1 text-xs text-slate-600 line-clamp-2">Sunlight-readable rugged tablet for live field diagnostics.</p>
+          </div>
+        </article>
+
+        <!-- 5. Black & Orange Rugged Field Tablet -->
+        <article class="gallery-card robot-card bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition cursor-pointer flex flex-col"
+          data-rcategory="terminals"
+          data-title="Industrial Rugged Android Field Tablet"
+          data-badge="Control Terminal"
+          data-img="images/robotics-rugged-tablet.jpg"
+          data-desc="Reinforced shock-proof Android tablet featuring high-impact corner bumpers in black and safety orange, rear mounting points for vehicle/drone cradles, and a sealed back shell engineered for agricultural robotics, drone flight apps, and harsh workshop environments."
+          data-specs="Protection: Corner-Bumper Drop-Resistant Shell|OS Platform: Android Field Control Ready|Rear Features: Camera, Speaker &amp; Mount Points|Applications: Drone GCS &amp; Rover Teleoperation">
+          <div class="aspect-square bg-white overflow-hidden">
+            <img src="images/robotics-rugged-tablet.jpg" alt="Industrial Rugged Android Field Tablet" class="w-full h-full object-contain p-3" />
+          </div>
+          <div class="p-4 flex-1 flex flex-col">
+            <span class="text-[11px] font-bold uppercase tracking-wider text-sky-700">Control Terminal</span>
+            <h3 class="mt-1 font-bold text-slate-900 text-base leading-snug">Reinforced Rugged Tablet</h3>
+            <p class="mt-1 text-xs text-slate-600 line-clamp-2">Drop-resistant Android tablet with safety-orange bumpers.</p>
+          </div>
+        </article>
+
+        <!-- 6. White Angled Desktop Touch Kiosk -->
+        <article class="gallery-card robot-card bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition cursor-pointer flex flex-col"
+          data-rcategory="terminals"
+          data-title="Desktop Touchscreen Control Kiosk"
+          data-badge="Control Terminal"
+          data-img="images/robotics-kiosk-terminal.jpg"
+          data-desc="Triangular wedge-style desktop touchscreen terminal designed for permanent placement inside farm offices, robotics labs, or workshop control desks. Includes built-in Ethernet (RJ45), USB/Type-C, microSD slot, and DC power input for continuous fleet monitoring and data logging."
+          data-specs="Form Factor: Angled Triangular Desk Kiosk|Connectivity: Ethernet (RJ45), USB &amp; Audio|Storage: Expandable microSD Slot|Power: Continuous DC Adapter Input">
+          <div class="aspect-square bg-white overflow-hidden">
+            <img src="images/robotics-kiosk-terminal.jpg" alt="Desktop Touchscreen Control Kiosk" class="w-full h-full object-contain p-3" />
+          </div>
+          <div class="p-4 flex-1 flex flex-col">
+            <span class="text-[11px] font-bold uppercase tracking-wider text-sky-700">Control Terminal</span>
+            <h3 class="mt-1 font-bold text-slate-900 text-base leading-snug">Desktop Touch Kiosk Console</h3>
+            <p class="mt-1 text-xs text-slate-600 line-clamp-2">A-frame control terminal with Ethernet, USB, and front camera.</p>
+          </div>
+        </article>
+
+        <!-- 7. Orange Slim Multi-Camera Tablet -->
+        <article class="gallery-card robot-card bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition cursor-pointer flex flex-col"
+          data-rcategory="terminals"
+          data-title="High-Visibility Orange Smart Tablet"
+          data-badge="Control Terminal"
+          data-img="images/robotics-orange-tablet.jpg"
+          data-desc="Sleek high-visibility orange tablet featuring a triple-lens rear camera array and flash sensor—well suited for quick field inspections, crop-health photo documentation, inventory scanning, and mobile robotics companion apps where bright visibility prevents loss outdoors."
+          data-specs="Colorway: High-Visibility Matte Orange|Camera: Triple Rear Camera Array + Flash|Role: Inspection &amp; Companion Controller|Portability: Slim Lightweight Enclosure">
+          <div class="aspect-square bg-white overflow-hidden">
+            <img src="images/robotics-orange-tablet.jpg" alt="High-Visibility Orange Smart Tablet" class="w-full h-full object-contain p-3" />
+          </div>
+          <div class="p-4 flex-1 flex flex-col">
+            <span class="text-[11px] font-bold uppercase tracking-wider text-sky-700">Control Terminal</span>
+            <h3 class="mt-1 font-bold text-slate-900 text-base leading-snug">Orange Field Inspection Tablet</h3>
+            <p class="mt-1 text-xs text-slate-600 line-clamp-2">High-visibility slim tablet with triple rear cameras.</p>
+          </div>
+        </article>
+
+        <!-- 8. Folio Stand Smart Tablet -->
+        <article class="gallery-card robot-card bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition cursor-pointer flex flex-col"
+          data-rcategory="terminals"
+          data-title="Folio-Stand Management Tablet"
+          data-badge="Control Terminal"
+          data-img="images/robotics-folio-tablet.jpg"
+          data-desc="Versatile wide-screen tablet paired with a protective grey folding kickstand cover. Ideal for training officers, workshop supervisors, and managers reviewing manuals, telemetry reports, CAD diagrams, or live equipment dashboards from any desk or vehicle."
+          data-specs="Stand: Integrated Folding Protective Folio|Display: Wide-Angle Crisp Touchscreen|Use Case: Training, Manuals &amp; Dashboards|Target User: Supervisors &amp; Field Engineers">
+          <div class="aspect-square bg-white overflow-hidden">
+            <img src="images/robotics-folio-tablet.jpg" alt="Folio-Stand Management Tablet" class="w-full h-full object-contain p-3" />
+          </div>
+          <div class="p-4 flex-1 flex flex-col">
+            <span class="text-[11px] font-bold uppercase tracking-wider text-sky-700">Control Terminal</span>
+            <h3 class="mt-1 font-bold text-slate-900 text-base leading-snug">Folio-Stand Operations Tablet</h3>
+            <p class="mt-1 text-xs text-slate-600 line-clamp-2">Protective stand tablet for engineering manuals and reporting.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
   <!-- EXPERIENCE & ACHIEVEMENTS -->
   <section id="experience" class="py-16 sm:py-20 bg-slate-50 border-t border-slate-200">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -706,6 +873,20 @@
       toast.classList.remove('hidden');
       e.target.reset();
       setTimeout(() => toast.classList.add('hidden'), 4000);
+    });
+
+    // Robotics Section Filter
+    document.querySelectorAll('.rfilter-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const filter = btn.dataset.rfilter;
+        document.querySelectorAll('.rfilter-btn').forEach(b => {
+          b.className = 'rfilter-btn px-4 py-1.5 rounded-full text-sm font-semibold bg-white border border-slate-300 text-slate-700 hover:bg-slate-100 transition';
+        });
+        btn.className = 'rfilter-btn px-4 py-1.5 rounded-full text-sm font-semibold bg-emerald-900 text-white transition';
+        document.querySelectorAll('.robot-card').forEach(card => {
+          card.classList.toggle('hidden', filter !== 'all' && card.dataset.rcategory !== filter);
+        });
+      });
     });
   </script>
 </body>
