@@ -1,0 +1,761 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mabrouk Traders Faisalabad | Precision Agriculture, Robotics &amp; Enterprise IT</title>
+  <meta name="description" content="Mabrouk Traders Faisalabad — Architectural-grade agricultural machinery, spray drones, autonomous robotics, and enterprise IT hardware systems." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            obsidian: '#0A0D0C',
+            charcoal: '#121715',
+            forest: '#0E241C',
+            emeraldRich: '#14533C',
+            brass: '#C9A25B',
+            brassSoft: '#E2C992',
+            paper: '#F6F5F0',
+            stoneLine: '#E2DFD7',
+            mutedInk: '#5C6662'
+          },
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+            display: ['"Space Grotesk"', 'system-ui', 'sans-serif'],
+            serif: ['"Instrument Serif"', 'Georgia', 'serif']
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    body { background-color: #F6F5F0; color: #111715; }
+    .hero-grain {
+      background-image: radial-gradient(rgba(255,255,255,0.06) 1px, transparent 1px);
+      background-size: 28px 28px;
+    }
+    .bento-card {
+      transition: transform 0.45s cubic-bezier(.16,1,.3,1), box-shadow 0.45s cubic-bezier(.16,1,.3,1), border-color 0.3s ease;
+    }
+    .bento-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 28px 60px -24px rgba(10,13,12,0.28);
+      border-color: rgba(201,162,91,0.7);
+    }
+    .bento-card:hover img {
+      transform: scale(1.06);
+    }
+    .bento-card img {
+      transition: transform 0.65s cubic-bezier(.16,1,.3,1);
+    }
+    .marquee-track {
+      display: flex;
+      width: max-content;
+      animation: marquee 32s linear infinite;
+    }
+    @keyframes marquee {
+      from { transform: translateX(0); }
+      to { transform: translateX(-50%); }
+    }
+    .tab-pill.active {
+      background: #0E241C;
+      color: #F6F5F0;
+      border-color: #0E241C;
+    }
+    .tab-pill-dark.active {
+      background: #C9A25B;
+      color: #0A0D0C;
+      border-color: #C9A25B;
+    }
+    .modal-blur {
+      background: rgba(10,13,12,0.82);
+      backdrop-filter: blur(10px);
+    }
+    .glass-nav {
+      background: rgba(10,13,12,0.82);
+      backdrop-filter: blur(14px);
+    }
+  </style>
+</head>
+<body class="font-sans antialiased selection:bg-brass selection:text-obsidian">
+
+  <!-- TWO-TIER HEADER: ROTATING ADVERTISEMENT TOP BAR + CLEAN NAVBAR -->
+  <header class="sticky top-0 z-50 shadow-md">
+    <!-- Top Rotating Announcement / Advertisement Ticker -->
+    <div class="bg-[#071A14] text-emerald-100 text-[11px] font-medium border-b border-emerald-900/60 overflow-hidden h-9 flex items-center">
+      <div class="marquee-track hover:[animation-play-state:paused] flex items-center whitespace-nowrap">
+        <!-- Set 1 -->
+        <span class="mx-6 inline-flex items-center gap-2">
+          <span class="px-2 py-0.5 rounded bg-amber-500 text-slate-950 font-extrabold text-[10px] uppercase tracking-wider">Call / WhatsApp</span>
+          <a href="tel:+923211708428" class="text-white font-semibold hover:text-amber-300 transition-colors">+92 321 1708428</a>
+        </span>
+        <span class="text-amber-400/60">◆</span>
+        <span class="mx-6 inline-flex items-center gap-2">
+          <span class="px-2 py-0.5 rounded bg-emerald-800 border border-emerald-600/60 text-amber-300 font-bold text-[10px] uppercase tracking-wider">Email</span>
+          <a href="mailto:info@mabrouktraders.pk" class="text-white font-semibold hover:text-amber-300 transition-colors">info@mabrouktraders.pk</a>
+        </span>
+        <span class="text-amber-400/60">◆</span>
+        <span class="mx-6 inline-flex items-center gap-2">
+          <span class="w-1.5 h-1.5 rounded-full bg-amber-400"></span>
+          <span>Sheikhupura Road, Faisalabad, Pakistan</span>
+        </span>
+        <span class="text-amber-400/60">◆</span>
+        <span class="mx-6 inline-flex items-center gap-2 text-amber-300 font-semibold">
+          Min. 1-Year Free Warranty · Govt. Registered Supplier
+        </span>
+        <span class="text-amber-400/60">◆</span>
+        <span class="mx-6 text-emerald-200/90">Mon – Sat: 9:00 AM – 6:00 PM</span>
+        <span class="text-amber-400/60">◆</span>
+        <!-- Set 2 (duplicate for seamless infinite loop) -->
+        <span class="mx-6 inline-flex items-center gap-2">
+          <span class="px-2 py-0.5 rounded bg-amber-500 text-slate-950 font-extrabold text-[10px] uppercase tracking-wider">Call / WhatsApp</span>
+          <a href="tel:+923211708428" class="text-white font-semibold hover:text-amber-300 transition-colors">+92 321 1708428</a>
+        </span>
+        <span class="text-amber-400/60">◆</span>
+        <span class="mx-6 inline-flex items-center gap-2">
+          <span class="px-2 py-0.5 rounded bg-emerald-800 border border-emerald-600/60 text-amber-300 font-bold text-[10px] uppercase tracking-wider">Email</span>
+          <a href="mailto:info@mabrouktraders.pk" class="text-white font-semibold hover:text-amber-300 transition-colors">info@mabrouktraders.pk</a>
+        </span>
+        <span class="text-amber-400/60">◆</span>
+        <span class="mx-6 inline-flex items-center gap-2">
+          <span class="w-1.5 h-1.5 rounded-full bg-amber-400"></span>
+          <span>Sheikhupura Road, Faisalabad, Pakistan</span>
+        </span>
+        <span class="text-amber-400/60">◆</span>
+        <span class="mx-6 inline-flex items-center gap-2 text-amber-300 font-semibold">
+          Min. 1-Year Free Warranty · Govt. Registered Supplier
+        </span>
+        <span class="text-amber-400/60">◆</span>
+        <span class="mx-6 text-emerald-200/90">Mon – Sat: 9:00 AM – 6:00 PM</span>
+        <span class="text-amber-400/60">◆</span>
+      </div>
+    </div>
+
+    <!-- Main Navigation Bar (Clean, single-line, zero wrapping/overlap) -->
+    <div class="bg-white/95 backdrop-blur-md border-b border-slate-200">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-[72px] flex items-center justify-between gap-4">
+        <!-- Logo -->
+        <a href="#top" class="flex items-center gap-3 shrink-0 group">
+          <div class="w-10 h-10 rounded-lg bg-[#0B2B20] p-1 flex items-center justify-center shrink-0">
+            <img src="images/logo.png" alt="Mabrouk Traders MTS Logo" class="w-full h-full object-contain"
+                 onerror="this.style.display='none'; document.getElementById('mts-fallback').style.display='block';" />
+            <svg id="mts-fallback" style="display:none;" class="w-7 h-7" viewBox="0 0 120 120" fill="none">
+              <path d="M56 36C45 31 35 20 35 10C47 12 56 22 58 34" fill="#34D399"/>
+              <path d="M64 36C75 31 85 20 85 10C73 12 64 22 62 34" fill="#34D399"/>
+              <path d="M26 70A34 34 0 0 1 94 70" stroke="#D97706" stroke-width="11"/>
+              <text x="60" y="69" text-anchor="middle" font-family="Space Grotesk, sans-serif" font-weight="700" font-size="22" fill="#FFFFFF">MTS</text>
+              <path d="M18 82C40 70 80 70 102 82C96 102 79 112 60 112C41 112 24 102 18 82Z" fill="#34D399"/>
+            </svg>
+          </div>
+          <div class="leading-tight whitespace-nowrap">
+            <span class="block font-display text-base sm:text-lg font-extrabold tracking-tight text-slate-900">MABROUK <span class="text-emerald-800">TRADERS</span></span>
+            <span class="block text-[9px] font-bold uppercase tracking-[0.2em] text-slate-500">Faisalabad · Est. 2015</span>
+          </div>
+        </a>
+
+        <!-- Desktop Nav Links -->
+        <nav class="hidden xl:flex items-center gap-6 text-[13px] font-semibold text-slate-700">
+          <a href="#about" class="hover:text-emerald-800 transition-colors whitespace-nowrap">About</a>
+          <a href="#divisions" class="hover:text-emerald-800 transition-colors whitespace-nowrap">Products</a>
+          <a href="#agriculture" class="hover:text-emerald-800 transition-colors whitespace-nowrap">Agriculture</a>
+          <a href="#it" class="hover:text-sky-700 transition-colors whitespace-nowrap">IT Solution</a>
+          <a href="#robotics" class="hover:text-amber-700 transition-colors whitespace-nowrap">Robotics</a>
+          <a href="#experience" class="hover:text-emerald-800 transition-colors whitespace-nowrap">Experience</a>
+          <a href="#workshop" class="hover:text-emerald-800 transition-colors whitespace-nowrap">Workshop</a>
+          <a href="#contact" class="hover:text-emerald-800 transition-colors whitespace-nowrap">Contact</a>
+        </nav>
+
+        <!-- Right CTA + Hamburger (single-line, never wraps) -->
+        <div class="flex items-center gap-3 shrink-0">
+          <a href="#contact" class="hidden sm:inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-amber-500 hover:bg-amber-400 text-slate-950 text-xs font-extrabold uppercase tracking-wider shadow-sm transition-colors whitespace-nowrap shrink-0">
+            Get a Quote
+            <svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </a>
+          <button id="menuBtn" aria-label="Menu" class="xl:hidden p-2 rounded-lg border border-slate-300 text-slate-800 hover:bg-slate-100">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile/Tablet Drawer -->
+    <div id="mobileDrawer" class="hidden xl:hidden bg-white border-b border-slate-200 shadow-lg px-5 py-4 space-y-1 text-sm font-semibold text-slate-800">
+      <a href="#about" class="block py-2 px-3 rounded hover:bg-emerald-50 hover:text-emerald-800">About</a>
+      <a href="#divisions" class="block py-2 px-3 rounded hover:bg-emerald-50 hover:text-emerald-800">Products</a>
+      <a href="#agriculture" class="block py-2 px-3 rounded hover:bg-emerald-50 hover:text-emerald-800">Agriculture Solution</a>
+      <a href="#it" class="block py-2 px-3 rounded hover:bg-sky-50 hover:text-sky-800">IT Solution</a>
+      <a href="#robotics" class="block py-2 px-3 rounded hover:bg-amber-50 hover:text-amber-800">Robotics</a>
+      <a href="#experience" class="block py-2 px-3 rounded hover:bg-emerald-50 hover:text-emerald-800">Experience</a>
+      <a href="#workshop" class="block py-2 px-3 rounded hover:bg-emerald-50 hover:text-emerald-800">Workshop</a>
+      <a href="#contact" class="block py-2 px-3 rounded hover:bg-emerald-50 hover:text-emerald-800">Contact</a>
+      <a href="#contact" class="block mt-3 py-3 rounded-lg bg-amber-500 text-slate-950 text-center font-bold uppercase tracking-wider text-xs">Get a Quote</a>
+    </div>
+  </header>
+
+  <!-- CINEMATIC FULL-SCREEN EDITORIAL HERO -->
+  <section id="top" class="relative bg-obsidian text-white overflow-hidden">
+    <div class="relative min-h-[82vh] flex items-center">
+      <img src="images/hero-banner.jpg" alt="Mabrouk Traders Precision Agriculture" class="absolute inset-0 w-full h-full object-cover object-center opacity-60 scale-105" />
+      <div class="absolute inset-0 bg-gradient-to-r from-obsidian via-obsidian/80 to-obsidian/20"></div>
+      <div class="absolute inset-0 bg-gradient-to-t from-obsidian via-transparent to-obsidian/40"></div>
+      <div class="absolute inset-0 hero-grain opacity-40"></div>
+
+      <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full py-20 lg:py-24">
+        <div class="grid lg:grid-cols-12 gap-12 items-end">
+          <div class="lg:col-span-8">
+            <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-white/5 border border-brass/40 text-brassSoft text-[11px] font-semibold uppercase tracking-[0.22em] mb-7">
+              <span class="w-1.5 h-1.5 rounded-full bg-brass"></span>
+              Precision Engineering · Since 2015
+            </div>
+            <h1 class="font-display text-4xl sm:text-6xl lg:text-[72px] font-bold leading-[1.03] tracking-tight">
+              Powering <span class="font-serif italic font-normal text-brassSoft">Modern</span><br />
+              Agriculture, Robotics<br />
+              &amp; Enterprise IT.
+            </h1>
+            <p class="mt-6 text-base sm:text-lg text-slate-300 max-w-2xl leading-relaxed">
+              From GPS-guided spray drones and autonomous orchard crawlers to commercial workstations and field control consoles — engineered and supported directly from Faisalabad.
+            </p>
+            <div class="mt-10 flex flex-wrap items-center gap-4">
+              <a href="#agriculture" class="px-7 py-3.5 rounded-full bg-brass hover:bg-brassSoft text-obsidian text-xs font-bold uppercase tracking-[0.16em] transition-colors">
+                Explore Machinery
+              </a>
+              <a href="#robotics" class="px-7 py-3.5 rounded-full border border-white/25 hover:border-brassSoft hover:text-brassSoft text-white text-xs font-bold uppercase tracking-[0.16em] transition-colors">
+                View Robotics Fleet
+              </a>
+            </div>
+          </div>
+
+          <!-- Floating Architectural Stat Card -->
+          <div class="lg:col-span-4">
+            <div class="bg-white/5 border border-white/15 backdrop-blur-md rounded-2xl p-6 space-y-5">
+              <div class="flex items-center justify-between border-b border-white/10 pb-4">
+                <div>
+                  <div class="font-display text-3xl font-bold text-brassSoft">16+</div>
+                  <div class="text-[11px] uppercase tracking-[0.18em] text-slate-400 mt-0.5">Flagship Systems</div>
+                </div>
+                <div class="text-right">
+                  <div class="font-display text-3xl font-bold text-white">1 Yr</div>
+                  <div class="text-[11px] uppercase tracking-[0.18em] text-slate-400 mt-0.5">Free Warranty</div>
+                </div>
+              </div>
+              <div class="grid grid-cols-2 gap-4 text-xs text-slate-300">
+                <div>
+                  <span class="block text-white font-semibold">Headquarters</span>
+                  Sheikhupura Rd, FSD
+                </div>
+                <div>
+                  <span class="block text-white font-semibold">Supply Scope</span>
+                  Govt. &amp; Private Sector
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Subtle Marquee Ticker -->
+    <div class="border-t border-b border-white/10 bg-charcoal py-3.5 overflow-hidden">
+      <div class="marquee-track text-[11px] uppercase tracking-[0.26em] text-slate-400 font-semibold">
+        <span class="mx-8">Precision Spray Drones</span><span class="text-brass">◆</span>
+        <span class="mx-8">Orchard Air-Blast Mist Blowers</span><span class="text-brass">◆</span>
+        <span class="mx-8">4WD Remote Orchard Mowers</span><span class="text-brass">◆</span>
+        <span class="mx-8">Tracked Crawler Tillers</span><span class="text-brass">◆</span>
+        <span class="mx-8">Rugged Control Tablets</span><span class="text-brass">◆</span>
+        <span class="mx-8">Enterprise Laptops &amp; Mini PCs</span><span class="text-brass">◆</span>
+        <span class="mx-8">Nationwide Spare Parts</span><span class="text-brass">◆</span>
+        <span class="mx-8">Precision Spray Drones</span><span class="text-brass">◆</span>
+        <span class="mx-8">Orchard Air-Blast Mist Blowers</span><span class="text-brass">◆</span>
+        <span class="mx-8">4WD Remote Orchard Mowers</span><span class="text-brass">◆</span>
+        <span class="mx-8">Tracked Crawler Tillers</span><span class="text-brass">◆</span>
+        <span class="mx-8">Rugged Control Tablets</span><span class="text-brass">◆</span>
+        <span class="mx-8">Enterprise Laptops &amp; Mini PCs</span><span class="text-brass">◆</span>
+        <span class="mx-8">Nationwide Spare Parts</span><span class="text-brass">◆</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3-PILLAR BENTO OVERVIEW -->
+  <section id="divisions" class="py-20 sm:py-24 bg-[#F4F1EA] text-slate-900 border-t border-[#E2DDD2]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-[0.24em] text-brass">Our Architecture</span>
+          <h2 class="font-display text-3xl sm:text-5xl font-bold text-slate-900 mt-2 tracking-tight">Products &amp; Divisions.</h2>
+        </div>
+        <p class="text-slate-600 max-w-md text-sm sm:text-base leading-relaxed">
+          Integrated hardware ecosystems spanning field machinery, autonomous robotics, and modern office IT infrastructure.
+        </p>
+      </div>
+
+      <div class="grid lg:grid-cols-12 gap-6">
+        <!-- Big Card: Agriculture -->
+        <a href="#agriculture" class="bento-card lg:col-span-6 relative rounded-2xl overflow-hidden min-h-[380px] flex flex-col justify-end p-8 bg-forest text-white border border-stoneLine">
+          <img src="images/mist-blower-sprayer.jpg" alt="Agriculture Solution" class="absolute inset-0 w-full h-full object-cover opacity-55" />
+          <div class="absolute inset-0 bg-gradient-to-t from-obsidian via-forest/55 to-transparent"></div>
+          <div class="relative z-10">
+            <span class="text-[11px] font-bold uppercase tracking-[0.22em] text-brassSoft">01 / Division</span>
+            <h3 class="font-display text-3xl font-bold mt-2">Agriculture Solution</h3>
+            <p class="text-slate-200 text-sm mt-2 max-w-md">Sprayers, multi-rotor spray drones, brush cutters, and hardened tillage implements.</p>
+            <span class="inline-flex items-center gap-2 mt-5 text-xs font-bold uppercase tracking-[0.18em] text-brassSoft">Explore 5 Systems &rarr;</span>
+          </div>
+        </a>
+
+        <!-- Right Stack -->
+        <div class="lg:col-span-6 grid sm:grid-cols-2 lg:grid-cols-1 gap-6">
+          <a href="#robotics" class="bento-card relative rounded-2xl overflow-hidden min-h-[178px] flex flex-col justify-end p-7 bg-obsidian text-white border border-stoneLine">
+            <img src="images/robotics-crawler-tiller.jpg" alt="Robotics Engineering" class="absolute inset-0 w-full h-full object-cover opacity-50" />
+            <div class="absolute inset-0 bg-gradient-to-r from-obsidian via-obsidian/70 to-transparent"></div>
+            <div class="relative z-10">
+              <span class="text-[11px] font-bold uppercase tracking-[0.22em] text-brassSoft">02 / Division</span>
+              <h3 class="font-display text-2xl font-bold mt-1">Robotics Engineering</h3>
+              <span class="inline-flex items-center gap-2 mt-2 text-xs font-semibold text-slate-300">8 Robots &amp; Control Tablets &rarr;</span>
+            </div>
+          </a>
+
+          <a href="#it" class="bento-card relative rounded-2xl overflow-hidden min-h-[178px] flex flex-col justify-end p-7 bg-charcoal text-white border border-stoneLine">
+            <img src="images/it-pc-minipc.jpg" alt="IT Solution" class="absolute inset-0 w-full h-full object-cover opacity-50" />
+            <div class="absolute inset-0 bg-gradient-to-r from-obsidian via-obsidian/70 to-transparent"></div>
+            <div class="relative z-10">
+              <span class="text-[11px] font-bold uppercase tracking-[0.22em] text-brassSoft">03 / Division</span>
+              <h3 class="font-display text-2xl font-bold mt-1">Enterprise IT Solution</h3>
+              <span class="inline-flex items-center gap-2 mt-2 text-xs font-semibold text-slate-300">Laptops, PCs, Mini PCs &amp; Mobiles &rarr;</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 01 / AGRICULTURE SOLUTION -->
+  <section id="agriculture" class="py-20 sm:py-24 bg-gradient-to-br from-[#0F3325] via-[#134431] to-[#0B261C] text-white border-t border-emerald-700/40">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-[0.24em] text-brass">01 / Division</span>
+          <h2 class="font-display text-3xl sm:text-5xl font-bold text-white mt-2 tracking-tight">Agriculture Solution</h2>
+        </div>
+        <div class="flex flex-wrap gap-2" data-filter-group="agri">
+          <button class="tab-pill active px-5 py-2 rounded-full text-xs font-bold uppercase tracking-wider border border-stoneLine transition-colors" data-filter="all">All (5)</button>
+          <button class="tab-pill px-5 py-2 rounded-full text-xs font-bold uppercase tracking-wider border border-stoneLine transition-colors" data-filter="sprayers">Sprayers</button>
+          <button class="tab-pill px-5 py-2 rounded-full text-xs font-bold uppercase tracking-wider border border-stoneLine transition-colors" data-filter="drones">Drones</button>
+          <button class="tab-pill px-5 py-2 rounded-full text-xs font-bold uppercase tracking-wider border border-stoneLine transition-colors" data-filter="implements">Implements</button>
+        </div>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <article class="bento-card bg-[#163329] border border-white/10 rounded-2xl overflow-hidden cursor-pointer flex flex-col"
+                 data-group="agri" data-category="sprayers" data-img="images/mist-blower-sprayer.jpg"
+                 data-title="Self-Propelled Orchard Mist Blower" data-badge="Agriculture · Sprayers"
+                 data-desc="Heavy-duty self-propelled orchard air-blast sprayer delivering high-velocity canopy penetration for citrus, mango, and guava plantations.">
+          <div class="aspect-[4/3] bg-slate-200 overflow-hidden"><img src="images/mist-blower-sprayer.jpg" alt="Orchard Mist Blower" class="w-full h-full object-cover" /></div>
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div><span class="text-[10px] font-bold uppercase tracking-[0.2em] text-brassSoft">Sprayers</span><h3 class="font-display text-xl font-bold text-white mt-1.5">Orchard Air-Blast Mist Blower</h3><p class="text-sm text-emerald-100/80 mt-2">Self-propelled turbine mist blower engineered for dense orchard rows.</p></div>
+            <span class="mt-4 text-xs font-bold text-brass uppercase tracking-wider">View Specifications &rarr;</span>
+          </div>
+        </article>
+
+        <article class="bento-card bg-[#163329] border border-white/10 rounded-2xl overflow-hidden cursor-pointer flex flex-col"
+                 data-group="agri" data-category="sprayers" data-img="images/knapsack-sprayer.jpg"
+                 data-title="Taibah Knapsack Power Sprayer" data-badge="Agriculture · Sprayers"
+                 data-desc="Reliable backpack knapsack sprayer with brass pressure cylinder, reinforced high-pressure hose, and ergonomic field harness.">
+          <div class="aspect-[4/3] bg-white overflow-hidden"><img src="images/knapsack-sprayer.jpg" alt="Taibah Knapsack Sprayer" class="w-full h-full object-contain p-3" /></div>
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div><span class="text-[10px] font-bold uppercase tracking-[0.2em] text-brassSoft">Sprayers</span><h3 class="font-display text-xl font-bold text-white mt-1.5">Taibah Knapsack Sprayer</h3><p class="text-sm text-emerald-100/80 mt-2">Durable high-pressure backpack unit for consistent row-crop spraying.</p></div>
+            <span class="mt-4 text-xs font-bold text-brass uppercase tracking-wider">View Specifications &rarr;</span>
+          </div>
+        </article>
+
+        <article class="bento-card bg-[#163329] border border-white/10 rounded-2xl overflow-hidden cursor-pointer flex flex-col"
+                 data-group="agri" data-category="drones" data-img="images/agri-drone.jpg"
+                 data-title="Multi-Rotor Agricultural Spray Drone" data-badge="Agriculture · Drones"
+                 data-desc="Precision hexacopter UAV sprayer featuring integrated payload tank and multi-nozzle atomizing boom to cut chemical waste and labor.">
+          <div class="aspect-[4/3] bg-slate-200 overflow-hidden"><img src="images/agri-drone.jpg" alt="Agricultural Spray Drone" class="w-full h-full object-cover" /></div>
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div><span class="text-[10px] font-bold uppercase tracking-[0.2em] text-brassSoft">Drones</span><h3 class="font-display text-xl font-bold text-white mt-1.5">Agricultural Spray Drone</h3><p class="text-sm text-emerald-100/80 mt-2">GPS-ready aerial spraying platform for fast, uniform field coverage.</p></div>
+            <span class="mt-4 text-xs font-bold text-brass uppercase tracking-wider">View Specifications &rarr;</span>
+          </div>
+        </article>
+
+        <article class="bento-card bg-[#163329] border border-white/10 rounded-2xl overflow-hidden cursor-pointer flex flex-col"
+                 data-group="agri" data-category="implements" data-img="images/brush-cutter.jpg"
+                 data-title="Backpack Brush Cutter Harvester" data-badge="Agriculture · Implements"
+                 data-desc="Flexible-shaft backpack engine cutter with circular harvesting blade and metal crop deflector guard for wheat, fodder, and clearing.">
+          <div class="aspect-[4/3] bg-white overflow-hidden"><img src="images/brush-cutter.jpg" alt="Backpack Brush Cutter" class="w-full h-full object-contain p-3" /></div>
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div><span class="text-[10px] font-bold uppercase tracking-[0.2em] text-brassSoft">Implements</span><h3 class="font-display text-xl font-bold text-white mt-1.5">Backpack Brush Cutter</h3><p class="text-sm text-emerald-100/80 mt-2">Balanced shoulder-mounted harvester for fodder and field clearing.</p></div>
+            <span class="mt-4 text-xs font-bold text-brass uppercase tracking-wider">View Specifications &rarr;</span>
+          </div>
+        </article>
+
+        <article class="bento-card bg-[#163329] border border-white/10 rounded-2xl overflow-hidden cursor-pointer flex flex-col sm:col-span-2 lg:col-span-2"
+                 data-group="agri" data-category="implements" data-img="images/tiller-implements.jpg"
+                 data-title="Rotary Tiller Blades &amp; Plow Implements" data-badge="Agriculture · Workshop"
+                 data-desc="Hardened steel rotary tiller shafts, blades, and furrow plow implements custom-fabricated at our Sheikhupura Road workshop in Faisalabad.">
+          <div class="aspect-[16/7] bg-slate-200 overflow-hidden"><img src="images/tiller-implements.jpg" alt="Rotary Tiller Blades" class="w-full h-full object-cover" /></div>
+          <div class="p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div><span class="text-[10px] font-bold uppercase tracking-[0.2em] text-brassSoft">Workshop Implements</span><h3 class="font-display text-xl font-bold text-white mt-1">Rotary Tiller Blades &amp; Plow Implements</h3><p class="text-sm text-emerald-100/80 mt-1">Custom-fabricated hardened steel soil-working implements.</p></div>
+            <span class="text-xs font-bold text-brass uppercase tracking-wider shrink-0">View Specifications &rarr;</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 02 / ROBOTICS ENGINEERING (DARK OBSIDIAN SHOWCASE) -->
+  <section id="robotics" class="py-20 sm:py-24 bg-gradient-to-b from-[#1A1C20] to-[#111316] text-white border-t border-amber-500/30">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-[0.24em] text-brassSoft">02 / Division</span>
+          <h2 class="font-display text-3xl sm:text-5xl font-bold text-white mt-2 tracking-tight">Robotics Engineering</h2>
+        </div>
+        <div class="flex flex-wrap gap-2" data-filter-group="robotics">
+          <button class="tab-pill-dark active px-5 py-2 rounded-full text-xs font-bold uppercase tracking-wider border border-white/15 transition-colors" data-filter="all">All (8)</button>
+          <button class="tab-pill-dark px-5 py-2 rounded-full text-xs font-bold uppercase tracking-wider border border-white/15 text-slate-300 transition-colors" data-filter="rovers">Field Robots</button>
+          <button class="tab-pill-dark px-5 py-2 rounded-full text-xs font-bold uppercase tracking-wider border border-white/15 text-slate-300 transition-colors" data-filter="consoles">Control Tablets</button>
+        </div>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+        <article class="bento-card bg-charcoal border border-white/10 rounded-2xl overflow-hidden cursor-pointer" data-group="robotics" data-category="rovers" data-img="images/robotics-wheeled-mower.jpg" data-title="4WD Remote-Controlled Orchard Mower" data-badge="Robotics · Field Robot" data-desc="Low-profile 4WD electric-hub remote mower with heavy front chain shield engineered for orchard floors.">
+          <div class="aspect-square bg-slate-900 overflow-hidden"><img src="images/robotics-wheeled-mower.jpg" alt="4WD Orchard Mower" class="w-full h-full object-cover"/></div>
+          <div class="p-4"><span class="text-[10px] font-bold uppercase tracking-[0.18em] text-brassSoft">Field Robot</span><h3 class="font-display text-base font-bold text-white mt-1">4WD Orchard Mower</h3></div>
+        </article>
+        <article class="bento-card bg-charcoal border border-white/10 rounded-2xl overflow-hidden cursor-pointer" data-group="robotics" data-category="rovers" data-img="images/robotics-mower-fleet.jpg" data-title="Dual-Chassis Robotic Mower Lineup" data-badge="Robotics · Field Robot" data-desc="Wheeled and rubber-tracked robotic mowers engineered for both flat turf and steep slopes.">
+          <div class="aspect-square bg-slate-900 overflow-hidden"><img src="images/robotics-mower-fleet.jpg" alt="Dual-Chassis Mower Fleet" class="w-full h-full object-cover"/></div>
+          <div class="p-4"><span class="text-[10px] font-bold uppercase tracking-[0.18em] text-brassSoft">Field Robot</span><h3 class="font-display text-base font-bold text-white mt-1">Wheeled &amp; Tracked Fleet</h3></div>
+        </article>
+        <article class="bento-card bg-charcoal border border-white/10 rounded-2xl overflow-hidden cursor-pointer" data-group="robotics" data-category="rovers" data-img="images/robotics-crawler-tiller.jpg" data-title="Tracked Crawler Multi-Attachment Tiller" data-badge="Robotics · Field Robot" data-desc="Compact orange rubber-tracked crawler with interchangeable spiral augers, tines, and paddle wheels.">
+          <div class="aspect-square bg-slate-900 overflow-hidden"><img src="images/robotics-crawler-tiller.jpg" alt="Tracked Crawler Tiller" class="w-full h-full object-cover"/></div>
+          <div class="p-4"><span class="text-[10px] font-bold uppercase tracking-[0.18em] text-brassSoft">Field Robot</span><h3 class="font-display text-base font-bold text-white mt-1">Crawler Rotary Tiller</h3></div>
+        </article>
+        <article class="bento-card bg-charcoal border border-white/10 rounded-2xl overflow-hidden cursor-pointer" data-group="robotics" data-category="consoles" data-img="images/robotics-field-operator.jpg" data-title="Outdoor Heavy-Machinery Control Tablet" data-badge="Robotics · Control Terminal" data-desc="Sunlight-readable rugged tablet built for live telemetry and diagnostics next to heavy machinery.">
+          <div class="aspect-square bg-slate-900 overflow-hidden"><img src="images/robotics-field-operator.jpg" alt="Outdoor Control Tablet" class="w-full h-full object-cover"/></div>
+          <div class="p-4"><span class="text-[10px] font-bold uppercase tracking-[0.18em] text-emerald-400">Control Tablet</span><h3 class="font-display text-base font-bold text-white mt-1">Field Operator Terminal</h3></div>
+        </article>
+        <article class="bento-card bg-charcoal border border-white/10 rounded-2xl overflow-hidden cursor-pointer" data-group="robotics" data-category="consoles" data-img="images/robotics-rugged-tablet.jpg" data-title="Industrial Rugged Android Field Tablet" data-badge="Robotics · Control Terminal" data-desc="Shock-proof Android tablet with safety-orange corner bumpers and rear mount points.">
+          <div class="aspect-square bg-white overflow-hidden"><img src="images/robotics-rugged-tablet.jpg" alt="Rugged Tablet" class="w-full h-full object-contain p-3"/></div>
+          <div class="p-4"><span class="text-[10px] font-bold uppercase tracking-[0.18em] text-emerald-400">Control Tablet</span><h3 class="font-display text-base font-bold text-white mt-1">Reinforced Rugged Tablet</h3></div>
+        </article>
+        <article class="bento-card bg-charcoal border border-white/10 rounded-2xl overflow-hidden cursor-pointer" data-group="robotics" data-category="consoles" data-img="images/robotics-kiosk-terminal.jpg" data-title="Desktop Touchscreen Control Kiosk" data-badge="Robotics · Control Terminal" data-desc="Triangular desktop touch terminal with Ethernet, USB, microSD, and continuous DC power.">
+          <div class="aspect-square bg-white overflow-hidden"><img src="images/robotics-kiosk-terminal.jpg" alt="Touch Kiosk" class="w-full h-full object-contain p-3"/></div>
+          <div class="p-4"><span class="text-[10px] font-bold uppercase tracking-[0.18em] text-emerald-400">Control Tablet</span><h3 class="font-display text-base font-bold text-white mt-1">Desktop Touch Kiosk</h3></div>
+        </article>
+        <article class="bento-card bg-charcoal border border-white/10 rounded-2xl overflow-hidden cursor-pointer" data-group="robotics" data-category="consoles" data-img="images/robotics-orange-tablet.jpg" data-title="High-Visibility Orange Smart Tablet" data-badge="Robotics · Control Terminal" data-desc="Slim high-visibility orange tablet with triple rear camera array for field inspection.">
+          <div class="aspect-square bg-white overflow-hidden"><img src="images/robotics-orange-tablet.jpg" alt="Orange Tablet" class="w-full h-full object-contain p-3"/></div>
+          <div class="p-4"><span class="text-[10px] font-bold uppercase tracking-[0.18em] text-emerald-400">Control Tablet</span><h3 class="font-display text-base font-bold text-white mt-1">Orange Inspection Tablet</h3></div>
+        </article>
+        <article class="bento-card bg-charcoal border border-white/10 rounded-2xl overflow-hidden cursor-pointer" data-group="robotics" data-category="consoles" data-img="images/robotics-folio-tablet.jpg" data-title="Folio-Stand Management Tablet" data-badge="Robotics · Control Terminal" data-desc="Protective folding-stand tablet ideal for supervisors, manuals, and fleet dashboards.">
+          <div class="aspect-square bg-white overflow-hidden"><img src="images/robotics-folio-tablet.jpg" alt="Folio Tablet" class="w-full h-full object-contain p-3"/></div>
+          <div class="p-4"><span class="text-[10px] font-bold uppercase tracking-[0.18em] text-emerald-400">Control Tablet</span><h3 class="font-display text-base font-bold text-white mt-1">Folio Operations Tablet</h3></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 03 / ENTERPRISE IT SOLUTION -->
+  <section id="it" class="py-20 sm:py-24 bg-gradient-to-b from-[#EAF2F8] to-[#DCE8F2] text-slate-900 border-t border-sky-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-[0.24em] text-brass">03 / Division</span>
+          <h2 class="font-display text-3xl sm:text-5xl font-bold text-slate-900 mt-2 tracking-tight">IT Solution</h2>
+        </div>
+        <div class="flex flex-wrap gap-2" data-filter-group="it">
+          <button class="tab-pill active px-5 py-2 rounded-full text-xs font-bold uppercase tracking-wider border border-stoneLine transition-colors" data-filter="all">All (4)</button>
+          <button class="tab-pill px-5 py-2 rounded-full text-xs font-bold uppercase tracking-wider border border-stoneLine transition-colors" data-filter="laptops">Laptops</button>
+          <button class="tab-pill px-5 py-2 rounded-full text-xs font-bold uppercase tracking-wider border border-stoneLine transition-colors" data-filter="pcs">PC &amp; Mini PC</button>
+          <button class="tab-pill px-5 py-2 rounded-full text-xs font-bold uppercase tracking-wider border border-stoneLine transition-colors" data-filter="mobiles">Mobiles</button>
+        </div>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <article class="bento-card bg-white border border-sky-200/80 shadow-sm rounded-2xl overflow-hidden cursor-pointer" data-group="it" data-category="laptops" data-img="images/it-laptops.jpg" data-title="Business &amp; Enterprise Laptops" data-badge="IT Solution · Laptops" data-desc="Commercial laptops configured with Core i5/i7, 16GB–32GB RAM, fast NVMe SSDs, and anti-glare Full HD displays.">
+          <div class="aspect-[4/3] bg-slate-100 overflow-hidden"><img src="images/it-laptops.jpg" alt="Business Laptops" class="w-full h-full object-cover"/></div>
+          <div class="p-5"><span class="text-[10px] font-bold uppercase tracking-[0.2em] text-sky-700">Laptops</span><h3 class="font-display text-lg font-bold text-slate-900 mt-1">Business Laptops</h3><p class="text-xs text-slate-600 mt-1.5">Lightweight corporate notebooks for offices and field engineering.</p></div>
+        </article>
+        <article class="bento-card bg-white border border-sky-200/80 shadow-sm rounded-2xl overflow-hidden cursor-pointer" data-group="it" data-category="pcs" data-img="images/it-pc-minipc.jpg" data-title="Desktop PC &amp; Mini PC Workstations" data-badge="IT Solution · PC &amp; Mini PC" data-desc="Full-tower desktop workstations and compact low-power Mini PCs tailored for ERP desks, CAD, and POS terminals.">
+          <div class="aspect-[4/3] bg-slate-100 overflow-hidden"><img src="images/it-pc-minipc.jpg" alt="PC & Mini PC" class="w-full h-full object-cover"/></div>
+          <div class="p-5"><span class="text-[10px] font-bold uppercase tracking-[0.2em] text-sky-700">PC &amp; Mini PC</span><h3 class="font-display text-lg font-bold text-slate-900 mt-1">PC Workstations</h3><p class="text-xs text-slate-600 mt-1.5">High-performance desktops built for continuous office operation.</p></div>
+        </article>
+        <article class="bento-card bg-white border border-sky-200/80 shadow-sm rounded-2xl overflow-hidden cursor-pointer" data-group="it" data-category="pcs" data-img="images/robotics-kiosk-terminal.jpg" data-title="POS &amp; Kiosk Touch Terminals" data-badge="IT Solution · Mini PC" data-desc="Space-saving touchscreen desktop kiosks with Ethernet, USB, and microSD support for retail and dispatch desks.">
+          <div class="aspect-[4/3] bg-white overflow-hidden"><img src="images/robotics-kiosk-terminal.jpg" alt="POS Kiosk Terminal" class="w-full h-full object-contain p-3"/></div>
+          <div class="p-5"><span class="text-[10px] font-bold uppercase tracking-[0.2em] text-sky-700">Mini PC &amp; POS</span><h3 class="font-display text-lg font-bold text-slate-900 mt-1">Touch Kiosk Systems</h3><p class="text-xs text-slate-600 mt-1.5">Integrated touch displays for reception, inventory, and billing.</p></div>
+        </article>
+        <article class="bento-card bg-white border border-sky-200/80 shadow-sm rounded-2xl overflow-hidden cursor-pointer" data-group="it" data-category="mobiles" data-img="images/it-mobiles.jpg" data-title="Smartphones &amp; Field Mobiles" data-badge="IT Solution · Mobiles" data-desc="Modern 4G/5G smartphones for corporate fleets, GPS field inspections, and smart agriculture companion apps.">
+          <div class="aspect-[4/3] bg-slate-100 overflow-hidden"><img src="images/it-mobiles.jpg" alt="Smartphones & Mobiles" class="w-full h-full object-cover"/></div>
+          <div class="p-5"><span class="text-[10px] font-bold uppercase tracking-[0.2em] text-sky-700">Mobiles</span><h3 class="font-display text-lg font-bold text-slate-900 mt-1">Smartphones &amp; Mobiles</h3><p class="text-xs text-slate-600 mt-1.5">Reliable communication devices for sales and field teams.</p></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- LEGACY & STANDARDS -->
+  <section id="about" class="py-20 bg-forest text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+      <div class="border-t border-brass/50 pt-5">
+        <div class="font-display text-3xl font-bold text-brassSoft">2015</div>
+        <h3 class="font-semibold text-white mt-2">Established in Faisalabad</h3>
+        <p class="text-sm text-emerald-100/80 mt-1.5">Supplying Federal, Provincial, NGO, and private-sector clients nationwide.</p>
+      </div>
+      <div class="border-t border-brass/50 pt-5">
+        <div class="font-display text-3xl font-bold text-brassSoft">1+ Yr</div>
+        <h3 class="font-semibold text-white mt-2">Free Warranty Backing</h3>
+        <p class="text-sm text-emerald-100/80 mt-1.5">Manufacturing-defect repair and maintenance covered across Pakistan.</p>
+      </div>
+      <div class="border-t border-brass/50 pt-5">
+        <div class="font-display text-3xl font-bold text-brassSoft">4+</div>
+        <h3 class="font-semibold text-white mt-2">Global Dealerships</h3>
+        <p class="text-sm text-emerald-100/80 mt-1.5">Taibah Industries, Yancheng Xinmingyue, Shandong Huasheng, TIME GROUP.</p>
+      </div>
+      <div class="border-t border-brass/50 pt-5">
+        <div class="font-display text-3xl font-bold text-brassSoft">24/7</div>
+        <h3 class="font-semibold text-white mt-2">Sheikhupura Rd Workshop</h3>
+        <p class="text-sm text-emerald-100/80 mt-1.5">Fabrication, parts inventory, and on-demand mobile workshop dispatch.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE & WORKSHOP SECTION -->
+  <section id="experience" class="py-20 bg-[#F7F3EC] text-slate-900 border-t border-[#E5DEC9]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="mb-12">
+        <span class="text-xs font-bold uppercase tracking-[0.24em] text-amber-700">Track Record</span>
+        <h2 class="font-display text-3xl sm:text-5xl font-bold text-slate-900 mt-2 tracking-tight">Experience &amp; Government Supply</h2>
+      </div>
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="bg-white border border-[#E5DEC9] shadow-sm rounded-2xl p-6">
+          <div class="text-xs font-bold uppercase tracking-widest text-emerald-800">2022 – 2023</div>
+          <h3 class="font-display text-lg font-bold text-slate-900 mt-2">Pest Warning &amp; Quality Control, Lahore</h3>
+          <p class="text-sm text-slate-600 mt-2 leading-relaxed">Supplied 50 hand sprayers to the Department of Pest Warning &amp; Quality Control of Pesticides, Agriculture House, 21-Davis Road, Lahore.</p>
+        </div>
+        <div class="bg-white border border-[#E5DEC9] shadow-sm rounded-2xl p-6">
+          <div class="text-xs font-bold uppercase tracking-widest text-emerald-800">2021 – 2022</div>
+          <h3 class="font-display text-lg font-bold text-slate-900 mt-2">Punjab Government Supply &amp; Training</h3>
+          <p class="text-sm text-slate-600 mt-2 leading-relaxed">Supplied tool items and hardness testers to the Punjab Government and delivered technical training to Field Wing officers across Punjab and KPK.</p>
+        </div>
+        <div class="bg-white border border-[#E5DEC9] shadow-sm rounded-2xl p-6">
+          <div class="text-xs font-bold uppercase tracking-widest text-emerald-800">Ongoing</div>
+          <h3 class="font-display text-lg font-bold text-slate-900 mt-2">Workshops &amp; Capacity Building</h3>
+          <p class="text-sm text-slate-600 mt-2 leading-relaxed">Organizing need-based seminars and technical training covering precision agriculture, drone sprayers, compliance, and productivity.</p>
+        </div>
+      </div>
+
+      <div id="workshop" class="mt-10 grid md:grid-cols-2 gap-6 pt-6">
+        <div class="bg-gradient-to-br from-forest to-[#0B1C16] border border-brass/30 rounded-2xl p-8">
+          <span class="text-xs font-bold uppercase tracking-widest text-brassSoft">After-Sales Support</span>
+          <h3 class="font-display text-2xl font-bold text-white mt-2">Sheikhupura Road Workshop</h3>
+          <p class="text-sm text-emerald-100/85 mt-3 leading-relaxed">Equipped with modern fabrication, repair, and maintenance machinery in Faisalabad. On-demand mobile workshop facilities staffed by qualified technicians are also available.</p>
+        </div>
+        <div class="bg-gradient-to-br from-[#182B3A] to-[#0F1B24] border border-white/15 rounded-2xl p-8">
+          <span class="text-xs font-bold uppercase tracking-widest text-brassSoft">Warranty Policy</span>
+          <h3 class="font-display text-2xl font-bold text-white mt-2">Minimum 1-Year Free Warranty</h3>
+          <p class="text-sm text-slate-200/85 mt-3 leading-relaxed">Every Mabrouk Traders product includes a minimum one-year free warranty with free repair and maintenance for any manufacturing defect.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT & QUOTE -->
+  <section id="contact" class="py-20 sm:py-24 bg-gradient-to-b from-[#0E241C] to-[#0A0D0C] text-white border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-12">
+      <div class="lg:col-span-5 space-y-6">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-[0.24em] text-brass">Direct Desk</span>
+          <h2 class="font-display text-3xl sm:text-5xl font-bold text-white mt-2 tracking-tight">Let’s build your order.</h2>
+          <p class="text-emerald-100/80 mt-3 text-sm sm:text-base leading-relaxed">Request pricing for bulk sprayers, autonomous robotics demos, or corporate IT deployments.</p>
+        </div>
+        <div class="space-y-3 text-sm">
+          <div class="p-4 rounded-xl bg-white/5 border border-white/10 text-white"><span class="block text-[11px] uppercase tracking-widest text-mutedInk font-bold">Workshop &amp; Office</span><span class="font-semibold text-white">Sheikhupura Road, Faisalabad, Pakistan</span></div>
+          <div class="p-4 rounded-xl bg-white/5 border border-white/10 text-white"><span class="block text-[11px] uppercase tracking-widest text-mutedInk font-bold">Email</span><a href="mailto:info@mabrouktraders.pk" class="font-semibold text-brassSoft hover:underline">info@mabrouktraders.pk</a></div>
+          <div class="p-4 rounded-xl bg-white/5 border border-white/10 text-white"><span class="block text-[11px] uppercase tracking-widest text-mutedInk font-bold">Phone / WhatsApp</span><a href="tel:+923211708428" class="font-semibold text-brassSoft hover:underline">+92 321 1708428</a></div>
+        </div>
+      </div>
+
+      <form id="quoteForm" class="lg:col-span-7 bg-[#12261F] border border-white/15 rounded-2xl p-7 sm:p-9 space-y-5">
+        <div class="grid sm:grid-cols-2 gap-5">
+          <div>
+            <label for="name" class="block text-[11px] font-bold uppercase tracking-widest text-brassSoft mb-1.5">Full Name *</label>
+            <input id="name" required type="text" placeholder="Your name" class="w-full px-4 py-3 bg-white text-slate-900 border border-stoneLine rounded-lg text-sm focus:outline-none focus:border-forest focus:ring-1 focus:ring-forest"/>
+          </div>
+          <div>
+            <label for="phone" class="block text-[11px] font-bold uppercase tracking-widest text-brassSoft mb-1.5">Phone / WhatsApp *</label>
+            <input id="phone" required type="tel" placeholder="+92 3XX XXXXXXX" class="w-full px-4 py-3 bg-white text-slate-900 border border-stoneLine rounded-lg text-sm focus:outline-none focus:border-forest focus:ring-1 focus:ring-forest"/>
+          </div>
+        </div>
+        <div class="grid sm:grid-cols-2 gap-5">
+          <div>
+            <label for="email" class="block text-[11px] font-bold uppercase tracking-widest text-brassSoft mb-1.5">Email Address *</label>
+            <input id="email" required type="email" placeholder="you@company.com" class="w-full px-4 py-3 bg-white text-slate-900 border border-stoneLine rounded-lg text-sm focus:outline-none focus:border-forest focus:ring-1 focus:ring-forest"/>
+          </div>
+          <div>
+            <label for="product" class="block text-[11px] font-bold uppercase tracking-widest text-brassSoft mb-1.5">Division</label>
+            <select id="product" class="w-full px-4 py-3 bg-white text-slate-900 border border-stoneLine rounded-lg text-sm focus:outline-none focus:border-forest focus:ring-1 focus:ring-forest">
+              <option value="Agriculture Solution">Agriculture Solution</option>
+              <option value="Robotics Engineering">Robotics Engineering</option>
+              <option value="Enterprise IT Solution">Enterprise IT Solution</option>
+              <option value="Workshop / Spare Parts">Workshop / Spare Parts</option>
+            </select>
+          </div>
+        </div>
+        <div>
+          <label for="message" class="block text-[11px] font-bold uppercase tracking-widest text-brassSoft mb-1.5">Project / Order Details *</label>
+          <textarea id="message" required rows="4" placeholder="Quantity, model, delivery city..." class="w-full px-4 py-3 bg-white text-slate-900 border border-stoneLine rounded-lg text-sm focus:outline-none focus:border-forest focus:ring-1 focus:ring-forest"></textarea>
+        </div>
+        <button type="submit" class="w-full sm:w-auto px-9 py-3.5 rounded-full bg-obsidian hover:bg-forest text-white text-xs font-bold uppercase tracking-[0.18em] transition-colors">
+          Send Inquiry via Email
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <!-- EXECUTIVE 4-COLUMN FOOTER -->
+  <footer class="bg-obsidian text-slate-300 border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 grid sm:grid-cols-2 lg:grid-cols-4 gap-10">
+      <div class="space-y-4">
+        <a href="#top" class="inline-flex items-center gap-3">
+          <div class="w-11 h-11 rounded-xl bg-white p-1.5 shrink-0">
+            <img src="images/logo.png" alt="Mabrouk Traders" class="w-full h-full object-contain"/>
+          </div>
+          <div class="leading-tight">
+            <span class="block font-display text-lg font-bold text-white">MABROUK <span class="text-brass">TRADERS</span></span>
+            <span class="block text-[10px] uppercase tracking-[0.22em] text-slate-400">Faisalabad · Est. 2015</span>
+          </div>
+        </a>
+        <p class="text-sm text-slate-400 leading-relaxed">Agricultural machinery, autonomous field robotics, and enterprise IT hardware engineered for Pakistan.</p>
+      </div>
+
+      <div>
+        <h4 class="font-display text-xs font-bold uppercase tracking-[0.2em] text-brassSoft mb-4">Navigation</h4>
+        <ul class="space-y-2.5 text-sm">
+          <li><a href="#top" class="hover:text-white transition-colors">Home</a></li>
+          <li><a href="#agriculture" class="hover:text-white transition-colors">Agriculture Solution</a></li>
+          <li><a href="#robotics" class="hover:text-white transition-colors">Robotics Engineering</a></li>
+          <li><a href="#it" class="hover:text-white transition-colors">Enterprise IT Solution</a></li>
+          <li><a href="#contact" class="hover:text-white transition-colors">Request Quote</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="font-display text-xs font-bold uppercase tracking-[0.2em] text-brassSoft mb-4">Key Systems</h4>
+        <ul class="space-y-2.5 text-sm text-slate-400">
+          <li><a href="#agriculture" class="hover:text-white transition-colors">Orchard Mist Blowers</a></li>
+          <li><a href="#agriculture" class="hover:text-white transition-colors">Agricultural Spray Drones</a></li>
+          <li><a href="#robotics" class="hover:text-white transition-colors">4WD Orchard Mowers</a></li>
+          <li><a href="#robotics" class="hover:text-white transition-colors">Tracked Crawler Tillers</a></li>
+          <li><a href="#it" class="hover:text-white transition-colors">Laptops, PCs &amp; Mobiles</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="font-display text-xs font-bold uppercase tracking-[0.2em] text-brassSoft mb-4">Contact</h4>
+        <ul class="space-y-3 text-sm text-slate-400">
+          <li>Sheikhupura Road,<br/>Faisalabad, Pakistan</li>
+          <li><a href="tel:+923211708428" class="text-white font-semibold hover:text-brassSoft">+92 321 1708428</a></li>
+          <li><a href="mailto:info@mabrouktraders.pk" class="hover:text-white">info@mabrouktraders.pk</a></li>
+          <li>Mon – Sat: 9:00 AM – 6:00 PM</li>
+        </ul>
+      </div>
+    </div>
+    <div class="border-t border-white/10 py-5">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-slate-500">
+        <span>&copy; 2026 Mabrouk Traders Faisalabad. All rights reserved.</span>
+        <span>Precision Agriculture · Robotics · Enterprise IT</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- LIGHTBOX MODAL -->
+  <div id="lightbox" class="fixed inset-0 z-50 hidden items-center justify-center p-4 modal-blur" role="dialog" aria-modal="true">
+    <div class="bg-white rounded-2xl max-w-4xl w-full overflow-hidden shadow-2xl flex flex-col md:flex-row max-h-[90vh]">
+      <div class="md:w-1/2 bg-slate-100 aspect-[4/3] md:aspect-auto flex items-center justify-center overflow-hidden">
+        <img id="lbImg" src="" alt="" class="w-full h-full object-contain p-3"/>
+      </div>
+      <div class="md:w-1/2 p-7 sm:p-9 flex flex-col justify-between overflow-y-auto">
+        <div>
+          <div class="flex items-start justify-between gap-4">
+            <span id="lbBadge" class="text-[11px] font-bold uppercase tracking-[0.2em] text-emeraldRich"></span>
+            <button id="lbClose" aria-label="Close" class="p-1.5 rounded-lg border border-stoneLine text-obsidian hover:bg-paper">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+            </button>
+          </div>
+          <h3 id="lbTitle" class="font-display text-2xl font-bold text-obsidian mt-3"></h3>
+          <p id="lbDesc" class="text-sm text-mutedInk mt-3 leading-relaxed"></p>
+        </div>
+        <button id="lbQuote" class="mt-7 w-full py-3.5 rounded-full bg-obsidian hover:bg-forest text-white text-xs font-bold uppercase tracking-[0.16em] transition-colors">
+          Request Quote for This Item
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const menuBtn = document.getElementById('menuBtn');
+    const drawer = document.getElementById('mobileDrawer');
+    menuBtn?.addEventListener('click', () => drawer.classList.toggle('hidden'));
+    drawer?.querySelectorAll('a').forEach(a => a.addEventListener('click', () => drawer.classList.add('hidden')));
+
+    document.querySelectorAll('[data-filter-group]').forEach(group => {
+      const g = group.dataset.filterGroup;
+      const btns = group.querySelectorAll('button[data-filter]');
+      btns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          btns.forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+          const f = btn.dataset.filter;
+          document.querySelectorAll(`article[data-group="${g}"]`).forEach(card => {
+            card.style.display = (f === 'all' || card.dataset.category === f) ? '' : 'none';
+          });
+        });
+      });
+    });
+
+    const lb = document.getElementById('lightbox');
+    const lbImg = document.getElementById('lbImg');
+    const lbBadge = document.getElementById('lbBadge');
+    const lbTitle = document.getElementById('lbTitle');
+    const lbDesc = document.getElementById('lbDesc');
+    let activeTitle = '';
+
+    document.querySelectorAll('article[data-title]').forEach(card => {
+      card.addEventListener('click', () => {
+        activeTitle = card.dataset.title;
+        lbImg.src = card.dataset.img;
+        lbImg.alt = card.dataset.title;
+        lbBadge.textContent = card.dataset.badge;
+        lbTitle.textContent = card.dataset.title;
+        lbDesc.textContent = card.dataset.desc;
+        lb.classList.remove('hidden');
+        lb.classList.add('flex');
+      });
+    });
+    const closeLb = () => { lb.classList.add('hidden'); lb.classList.remove('flex'); };
+    document.getElementById('lbClose').addEventListener('click', closeLb);
+    lb.addEventListener('click', e => { if (e.target === lb) closeLb(); });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLb(); });
+    document.getElementById('lbQuote').addEventListener('click', () => {
+      closeLb();
+      document.getElementById('message').value = `I would like a quote and specs for: ${activeTitle}.`;
+      document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
+    });
+
+    document.getElementById('quoteForm').addEventListener('submit', e => {
+      e.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      const phone = document.getElementById('phone').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const product = document.getElementById('product').value;
+      const message = document.getElementById('message').value.trim();
+      const subject = encodeURIComponent(`Website Inquiry: ${product} — ${name}`);
+      const body = encodeURIComponent(`Name: ${name}\nPhone: ${phone}\nEmail: ${email}\nDivision: ${product}\n\nDetails:\n${message}`);
+      window.location.href = `mailto:info@mabrouktraders.pk?subject=${subject}&body=${body}`;
+    });
+  </script>
+</body>
+</html>
